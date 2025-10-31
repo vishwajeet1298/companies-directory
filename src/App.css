@@ -1,0 +1,58 @@
+
+
+.App {
+    padding: 20px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    max-width: 1000px;
+    margin: auto;
+    background-color: #f4f6f8;
+}
+
+
+h1 {
+    text-align: center;
+    margin-bottom: 30px;
+    color: #2c3e50;
+    font-size: 2rem;
+}
+
+.card-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin: 0 auto;
+    align-items: center;
+  }
+  
+
+.loading,
+.error,
+.no-results {
+    text-align: center;
+    font-size: 1rem;
+    margin: 20px 0;
+    animation: fadeIn 0.5s ease-in-out;
+}
+
+.loading {
+    color: #007bff;
+}
+
+.error {
+    color: red;
+    font-weight: bold;
+}
+
+.no-results {
+    color: #888;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
